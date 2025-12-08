@@ -1,3 +1,1 @@
-Hello Git
-updating the file with version 2
-change from feature1 branch
+FEATURE1 version of line
